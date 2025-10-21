@@ -1,0 +1,16 @@
+{
+  "adapterModule": "./server/mcp/snowflakeAdapter.ts",
+  "options": {
+    "command": "uvx",
+    "args": [
+      "snowflake-labs-mcp",
+      "--service-config-file",
+      "/Users/strattoncarroll/.mcp/tools_config.yaml",
+      "--connection-name",
+      "hwhi_mcp_test",
+      "--authenticator",
+      "externalbrowser"
+    ],
+    "toolName": "snowflake_sql"
+  }
+}
